@@ -1,0 +1,115 @@
+.authWrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-primary);
+}
+
+.authCard {
+    width: 100%;
+    max-width: 380px;
+    padding: 2.5rem 2rem;
+    background-color: var(--bg-secondary);
+    border-radius: 14px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+}
+
+.authCard h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.3rem;
+    text-align: center;
+}
+
+.authSubtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-bottom: 1.8rem;
+}
+
+.authForm {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.authForm input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    background-color: var(--bg-input);
+    box-shadow: none;
+    border: 1px solid var(--border-color);
+}
+
+.authError {
+    color: #f87171;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.authSubmit {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #339cff;
+    border: none;
+    color: #fff;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-top: 0.4rem;
+}
+
+.authSubmit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.authDivider {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin: 1.3rem 0;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.authDivider::before,
+.authDivider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--border-color);
+}
+
+.googleBtn {
+    width: 100%;
+    padding: 11px;
+    border-radius: 8px;
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.authFooter {
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.authFooter a {
+    color: #339cff;
+    cursor: pointer;
+    text-decoration: none;
+}
