@@ -5,11 +5,14 @@
     align-items: center;
     justify-content: center;
     background-color: var(--bg-primary);
+    padding: 1rem;
+    box-sizing: border-box;
 }
 
 .authCard {
     width: 100%;
     max-width: 380px;
+    box-sizing: border-box;
     padding: 2.5rem 2rem;
     background-color: var(--bg-secondary);
     border-radius: 14px;
@@ -61,7 +64,15 @@
     color: #fff;
     font-size: 0.9rem;
     cursor: pointer;
-    margin-top: 0.4rem;
+    margin: 0.4rem 0 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.authSubmit:hover:not(:disabled) {
+    background-color: #1f8bf0;
 }
 
 .authSubmit:disabled {
@@ -99,6 +110,12 @@
     align-items: center;
     justify-content: center;
     gap: 0.6rem;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.googleBtn:hover {
+    background-color: var(--bg-hover);
 }
 
 .authFooter {
@@ -112,4 +129,10 @@
     color: #339cff;
     cursor: pointer;
     text-decoration: none;
+}
+
+@media (max-width: 420px) {
+    .authCard {
+        padding: 2rem 1.25rem;
+    }
 }
