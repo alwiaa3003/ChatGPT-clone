@@ -112,11 +112,13 @@ function Signup() {
                     </button>
                 </form>
 
-                <div className="authDivider">OR</div>
+                {auth && <div className="authDivider">OR</div>}
 
-                <button className="googleBtn" onClick={handleGoogleSignup} type="button">
-                    <i className="fa-brands fa-google"></i> Continue with Google
-                </button>
+                {auth && (
+                    <button className="googleBtn" onClick={handleGoogleSignup} type="button">
+                        <i className="fa-brands fa-google"></i> Continue with Google
+                    </button>
+                )}
 
                 <p className="authFooter">
                     Already have an account? <Link to="/login">Log in</Link>
